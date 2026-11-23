@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Student</title>
+</head>
+<body>
+
+    <h1>Edit Student Details</h1>
+
+    <form method="POST">
+
+        {% csrf_token %}
+
+        <label>Name:</label>
+        <input type="text" name="name"
+               value="{{ student.name }}" required>
+
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email"
+               value="{{ student.email }}" required>
+
+        <br><br>
+
+        <label>Age:</label>
+        <input type="number" name="age"
+               value="{{ student.age }}" required>
+
+        <br><br>
+
+        <label>City:</label>
+        <input type="text" name="city"
+               value="{{ student.city }}" required>
+
+        <br><br>
+
+        <button type="submit">Update Student</button>
+
+    </form>
+
+    <br>
+
+    <a href="{% url 'student_list' %}">Back to Student List</a>
+
+</body>
+</html>
