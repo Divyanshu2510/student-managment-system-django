@@ -22,7 +22,6 @@ def add_student(request):
         email = request.POST.get('email')
         age = request.POST.get('age')
         city = request.POST.get('city')
-
         Student.objects.create(
             name=name,
             email=email,
